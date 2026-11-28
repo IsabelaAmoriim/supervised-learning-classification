@@ -29,3 +29,9 @@ This project investigates the application of supervised machine learning techniq
 ## Project Status
 
 Under development.
+
+## Project Documentation
+
+- [Research Problem and Biological Background](docs/problem_statement.md)
+- [Experimental Design](docs/experimental_design.md)
+- [Evaluation Metrics and Methodological Rationale](docs/evaluation_metrics.md)
