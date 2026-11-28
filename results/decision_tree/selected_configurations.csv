@@ -1,0 +1,6 @@
+fold,model__class_weight,model__criterion,model__max_depth,model__min_samples_leaf
+1,balanced,entropy,,1
+2,balanced,gini,6.0,3
+3,balanced,entropy,,1
+4,balanced,gini,6.0,5
+5,balanced,gini,6.0,3
