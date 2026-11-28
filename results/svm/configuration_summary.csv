@@ -1,0 +1,37 @@
+configuration,mean,std
+"{'model__C': 10, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': 'passthrough'}",0.5772021588618947,0.009056432790257727
+"{'model__C': 10, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.574640669859763,0.012436140358115001
+"{'model__C': 10, 'model__class_weight': None, 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.5720262052673916,0.011265167083055302
+"{'model__C': 1, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': 'passthrough'}",0.5694817852080228,0.010628960930755268
+"{'model__C': 10, 'model__class_weight': None, 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': 'passthrough'}",0.5661388523740538,0.006845824099875529
+"{'model__C': 10, 'model__class_weight': None, 'model__kernel': 'linear', 'scaler': MinMaxScaler()}",0.5660684184031156,0.009262650860099437
+"{'model__C': 10, 'model__class_weight': None, 'model__kernel': 'linear', 'scaler': 'passthrough'}",0.5632669636041795,0.014104425038357477
+"{'model__C': 1, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.5623365611213947,0.023206150044309946
+"{'model__C': 1, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': StandardScaler()}",0.5603716495216483,0.016293850458925802
+"{'model__C': 1, 'model__class_weight': None, 'model__kernel': 'linear', 'scaler': StandardScaler()}",0.5590746327053738,0.028868077518224854
+"{'model__C': 10, 'model__class_weight': 'balanced', 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': 'passthrough'}",0.5555689796677583,0.010674479463221774
+"{'model__C': 1, 'model__class_weight': None, 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.5539220013820716,0.019907432792545157
+"{'model__C': 10, 'model__class_weight': 'balanced', 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.5524370698473837,0.014239060297515243
+"{'model__C': 10, 'model__class_weight': 'balanced', 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.5514502269466373,0.013019422154266944
+"{'model__C': 1, 'model__class_weight': 'balanced', 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': 'passthrough'}",0.5506639946904424,0.00896590186687947
+"{'model__C': 1, 'model__class_weight': 'balanced', 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.5492885244095611,0.010632965738162695
+"{'model__C': 10, 'model__class_weight': None, 'model__kernel': 'linear', 'scaler': StandardScaler()}",0.5470505144536644,0.02589060615806792
+"{'model__C': 10, 'model__class_weight': 'balanced', 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': 'passthrough'}",0.546425008316279,0.010795633555005449
+"{'model__C': 1, 'model__class_weight': 'balanced', 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': StandardScaler()}",0.5438095274746024,0.023442155522508234
+"{'model__C': 10, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': StandardScaler()}",0.5404200184598116,0.017383324065932577
+"{'model__C': 1, 'model__class_weight': 'balanced', 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.533998478574878,0.004615454442920504
+"{'model__C': 10, 'model__class_weight': 'balanced', 'model__kernel': 'linear', 'scaler': 'passthrough'}",0.5324369715057296,0.01497891102398559
+"{'model__C': 10, 'model__class_weight': 'balanced', 'model__kernel': 'linear', 'scaler': MinMaxScaler()}",0.5304195089402078,0.01450761908837018
+"{'model__C': 1, 'model__class_weight': 'balanced', 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': 'passthrough'}",0.5218157288691805,0.010082006576343575
+"{'model__C': 1, 'model__class_weight': 'balanced', 'model__kernel': 'linear', 'scaler': 'passthrough'}",0.5099331995422605,0.00566396100588283
+"{'model__C': 1, 'model__class_weight': 'balanced', 'model__kernel': 'linear', 'scaler': MinMaxScaler()}",0.5098564475864651,0.017946178948663977
+"{'model__C': 1, 'model__class_weight': 'balanced', 'model__kernel': 'linear', 'scaler': StandardScaler()}",0.5086688531631689,0.01638442400648436
+"{'model__C': 10, 'model__class_weight': 'balanced', 'model__kernel': 'linear', 'scaler': StandardScaler()}",0.5047770251859651,0.01953290363377149
+"{'model__C': 10, 'model__class_weight': 'balanced', 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': StandardScaler()}",0.48989461253603217,0.0196377609756877
+"{'model__C': 1, 'model__class_weight': None, 'model__kernel': 'linear', 'scaler': MinMaxScaler()}",0.47579778014766383,0.031177521547874995
+"{'model__C': 1, 'model__class_weight': None, 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': 'passthrough'}",0.4436789619421536,0.025911302271460483
+"{'model__C': 1, 'model__class_weight': 'balanced', 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': StandardScaler()}",0.38337600302635166,0.011993522229533895
+"{'model__C': 1, 'model__class_weight': None, 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': StandardScaler()}",0.3721256513848704,0.011502975417681052
+"{'model__C': 10, 'model__class_weight': 'balanced', 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': StandardScaler()}",0.365063319694006,0.012070240337171646
+"{'model__C': 10, 'model__class_weight': None, 'model__gamma': 1.0, 'model__kernel': 'rbf', 'scaler': StandardScaler()}",0.35648959059853075,0.00960712000799746
+"{'model__C': 1, 'model__class_weight': None, 'model__kernel': 'linear', 'scaler': 'passthrough'}",0.3547987075206141,0.011095087780752777

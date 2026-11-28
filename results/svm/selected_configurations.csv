@@ -1,0 +1,6 @@
+fold,model__C,model__class_weight,model__gamma,model__kernel,scaler
+1,1,,scale,rbf,passthrough
+2,10,,scale,rbf,MinMaxScaler()
+3,10,,scale,rbf,MinMaxScaler()
+4,10,,scale,rbf,MinMaxScaler()
+5,10,,scale,rbf,passthrough

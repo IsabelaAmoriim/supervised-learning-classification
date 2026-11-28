@@ -1,0 +1,6 @@
+,fold,best_params,accuracy,precision_macro,recall_macro,f1_macro
+0,1,"{'model__C': 1, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': 'passthrough'}",0.6313993174061433,0.6162379217175158,0.54554087620748,0.5595121135022614
+1,2,"{'model__C': 10, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.6177474402730375,0.6510368908306028,0.5668744399360016,0.5761371309209155
+2,3,"{'model__C': 10, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.5993150684931506,0.6108776844070961,0.6063712694815754,0.6006938349345543
+3,4,"{'model__C': 10, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': MinMaxScaler()}",0.5376712328767124,0.4914766591274935,0.422731385966031,0.4451885729210677
+4,5,"{'model__C': 10, 'model__class_weight': None, 'model__gamma': 'scale', 'model__kernel': 'rbf', 'scaler': 'passthrough'}",0.6438356164383562,0.6402780885081305,0.6255680979227491,0.6281111671833322
