@@ -1,55 +1,142 @@
 # Experimental Design
 
-## 1. Evaluation Strategy
+## 1. Objective
 
-The proposed experimental protocol uses Stratified 5-Fold Cross-Validation to evaluate and compare the classification algorithms.
+The experimental design aims to ensure a fair, reproducible, and methodologically consistent comparison of four supervised classification algorithms:
 
-## 2. Methodological Rationale
+- K-Nearest Neighbors (KNN)
+- Decision Tree
+- Random Forest
+- Support Vector Machine (SVM)
 
-The Yeast dataset presents a relatively limited number of instances and substantial class imbalance.
+All algorithms will be evaluated using the same dataset, experimental partitions, and evaluation metrics.
 
-Stratified cross-validation was selected to preserve approximately the original class distribution across folds and reduce dependence on a single training and testing split.
+## 2. Dataset Preparation
 
-Five folds were selected because the least represented class contains only five instances. A larger number of folds would prevent this class from being represented in every validation fold.
+The exploratory data analysis identified:
 
-## 3. Alternatives Considered
+- 1,484 original instances.
+- 22 additional occurrences of fully duplicated records.
+- 1,462 instances after duplicate removal.
+- Eight numerical predictive features.
+- Ten target classes.
+- No identified missing values.
+- A class imbalance ratio of 88.8:1 after duplicate removal.
 
-| Method | Limitation |
-|---|---|
-| Holdout | High dependence on a single data partition. |
-| Random Subsampling | Uneven participation of instances in evaluation subsets. |
-| Standard K-Fold | Does not explicitly preserve class proportions. |
-| Leave-One-Out | Higher computational cost. |
-| 10-Fold Cross-Validation | Insufficient minority-class instances for representation in every fold. |
+The protein identifier will be excluded from the predictive features.
 
-## 4. Experimental Configuration
+All eight predictive features will initially be preserved.
 
-| Parameter | Value |
-|---|---|
-| Cross-validation method | Stratified K-Fold |
-| Number of folds | 5 |
-| Shuffle | True |
-| Random state | 42 |
-| Minimum configurations per algorithm | 2 |
+No automatic outlier removal, imputation, dimensionality reduction, or feature selection will be performed.
 
-All classifiers will be evaluated using identical cross-validation partitions and evaluation metrics.
+Detailed evidence supporting these decisions is available in the exploratory data analysis notebook.
 
-## 5. Data Leakage Prevention
+## 3. Evaluation Strategy
 
-Preprocessing operations that estimate parameters from data must be fitted exclusively on the training subset of each fold.
+Nested Stratified Cross-Validation will be employed to separate hyperparameter selection from performance estimation.
 
-Scikit-learn pipelines will be used where appropriate to integrate preprocessing and model training.
+### Outer Cross-Validation
 
-## 6. Reproducibility
+- Method: Stratified K-Fold.
+- Number of folds: 5.
+- Shuffle: True.
+- Random state: 42.
+- Purpose: Performance estimation.
 
-The experimental protocol will use fixed random seeds, documented hyperparameter configurations, consistent data partitions, and recorded software dependencies.
+### Inner Cross-Validation
 
-## 7. Limitations
+- Method: Stratified K-Fold.
+- Number of folds: 4.
+- Shuffle: True.
+- Random state: 42.
+- Purpose: Hyperparameter and preprocessing configuration selection.
+- Selection criterion: Macro F1-score.
 
-Despite stratification, extremely rare classes may produce unstable class-specific performance estimates.
+The number of folds was established considering the limited representation of the ERL class, which contains only five instances.
 
-Performance estimates used for hyperparameter selection may also be optimistically biased. Nested cross-validation could provide a more rigorous evaluation of the model selection procedure.
+Each outer training partition contains four ERL instances, allowing four-fold stratified inner cross-validation.
 
-## Status
+## 4. Data Leakage Prevention
 
-Proposed experimental protocol, subject to verification during implementation.
+All data-dependent preprocessing operations must be fitted exclusively on the corresponding training partitions.
+
+This includes:
+
+- Feature scaling.
+- Feature selection, if investigated.
+- Resampling, if investigated.
+- Hyperparameter optimization.
+
+Scikit-learn pipelines will be employed when appropriate to ensure that transformations are consistently applied within the cross-validation procedure.
+
+Outer test partitions must not be used to select hyperparameters.
+
+Fully duplicated records will be removed before generating the experimental partitions.
+
+## 5. Hyperparameter Investigation
+
+Each classification algorithm must be evaluated using at least two hyperparameter configurations.
+
+Candidate configurations will be compared using inner cross-validation.
+
+The selected configuration will be refitted on the corresponding outer training partition and evaluated on the outer test partition.
+
+Inner validation results and selected configurations will be recorded to support the discussion of hyperparameter effects.
+
+## 6. Evaluation Metrics
+
+Primary metric:
+
+- Macro F1-score.
+
+Complementary metrics:
+
+- Accuracy.
+- Macro Precision.
+- Macro Recall.
+
+Additional evaluation:
+
+- Class-specific precision, recall, F1-score, and support.
+- Confusion matrices.
+- Mean and standard deviation across outer folds.
+
+Macro averaging was selected because all localization classes are considered relevant to the comparative objective, regardless of their frequency.
+
+## 7. Baseline Model
+
+A DummyClassifier using the most frequent strategy will be evaluated using the same outer cross-validation partitions.
+
+The baseline will establish a reference for assessing whether the classification algorithms learn meaningful predictive patterns.
+
+## 8. Reproducibility and Fair Comparison
+
+All group members must use:
+
+- The same source dataset.
+- The same duplicate-removal procedure.
+- The same ordering of instances.
+- The same predictive features.
+- The same outer and inner partitioning strategies.
+- The same evaluation metrics.
+- The same random seed.
+
+Algorithm-specific preprocessing and hyperparameters may differ when methodologically justified.
+
+## 9. Limitations
+
+The ERL class contains only five instances, limiting the reliability of minority-class performance estimates.
+
+The exploratory analysis was conducted on the complete dataset. Consequently, the experimental design was informed by observations from the available data and does not constitute a completely independent external validation.
+
+Identical feature vectors associated with distinct protein identifiers are initially preserved. Their potential influence on performance estimation should be acknowledged.
+
+Although nested cross-validation separates hyperparameter selection from outer-fold evaluation, selecting the final algorithm family based on the comparative results may introduce additional selection optimism.
+
+External validation on an independent dataset would be necessary to strengthen conclusions regarding generalization.
+
+## 10. Supporting Documentation
+
+- [Dataset Investigation](../notebooks/00_dataset_investigation.ipynb)
+- [Problem Statement](problem_statement.md)
+- [Evaluation Metrics](evaluation_metrics.md)
