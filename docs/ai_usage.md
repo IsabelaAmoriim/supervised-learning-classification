@@ -105,3 +105,65 @@ A utilização da inteligência artificial contribuiu para o desenvolvimento dos
 Os resultados experimentais apresentados foram obtidos mediante a execução dos códigos. A responsabilidade pela compreensão dos algoritmos, pela revisão das implementações e pela interpretação dos resultados permanece com os integrantes do grupo.
 
 Este registro apresenta uma síntese retrospectiva das interações, não uma transcrição integral dos prompts originais.
+
+---
+
+# Declaração de Uso de Inteligência Artificial Generativa — Erick Raposo
+
+## 1. Identificação
+
+- **Integrante:** Erick Raposo.
+- **Ferramenta utilizada:** Gemini (Google Antigravity).
+- **Período de utilização:** novembro de 2026.
+
+## 2. Finalidade da utilização
+
+A inteligência artificial generativa foi utilizada como ferramenta de apoio nas seguintes etapas do trabalho:
+
+- Compreensão dos requisitos do enunciado e alinhamento com o protocolo experimental compartilhado do grupo (`docs/experimental_design.md` e `src/`).
+- Estudo do funcionamento teórico, critérios de divisão, controle de complexidade e formulação matemática dos algoritmos Árvore de Decisão (*Decision Tree*) e *Random Forest*.
+- Elaboração do pseudocódigo detalhado do algoritmo *Random Forest*.
+- Estruturação e implementação dos notebooks `04_decision_tree.ipynb` e `05_random_forest.ipynb` utilizando os módulos compartilhados `preprocessing.py` e `evaluation.py`.
+- Definição e justificativa das grades de hiperparâmetros avaliadas na validação cruzada estratificada aninhada.
+- Interpretação das métricas, análise da influência dos hiperparâmetros, leitura das matrizes de confusão e redação da fundamentação teórica e conclusões dos notebooks.
+
+## 3. Registro dos prompts
+
+| Etapa | Síntese das solicitações realizadas |
+|---|---|
+| Compreensão do projeto | Explicar a divisão de tarefas, a documentação do projeto (`problem_statement.md` e `experimental_design.md`) e o protocolo de validação cruzada aninhada. |
+| Fundamentação teórica | Explicar detalhadamente o funcionamento da Árvore de Decisão (CART, Gini, Entropia) e do Random Forest (*bagging*, seleção aleatória de atributos e pseudocódigo). |
+| Implementação | Implementar os notebooks de Árvore de Decisão e Random Forest seguindo o padrão do repositório com `preprocessing.py` e `evaluation.py`. |
+| Hiperparâmetros | Explicar a composição das 48 configurações de cada grade e justificar a escolha de cada hiperparâmetro em comparação com o SVM. |
+| Análise e redação | Completar a fundamentação teórica, interpretação dos resultados, análise de hiperparâmetros, matrizes de confusão, conclusões e referências nos notebooks. |
+
+### 3.1. Compreensão do enunciado e protocolo experimental
+
+- Explique a documentação do projeto (`problem_statement.md` e `experimental_design.md`) e como minha parte (Árvore de Decisão e Random Forest) se integra ao restante do grupo.
+- Explique o conceito de matriz de confusão e como a avaliação será conduzida no trabalho.
+
+### 3.2. Fundamentação teórica e pseudocódigo
+
+- Explique detalhadamente o funcionamento dos algoritmos Árvore de Decisão e Random Forest, incluindo critérios de impureza (Gini e Entropia), amostragem *bootstrap*, seleção aleatória de atributos e o pseudocódigo detalhado do Random Forest.
+
+### 3.3. Implementação e experimentação
+
+- Implemente os notebooks da Árvore de Decisão e do Random Forest seguindo o padrão do repositório e utilizando os módulos compartilhados `preprocessing.py` e `evaluation.py`.
+- Explique a formação das 48 configurações testadas na grade de hiperparâmetros e justifique cada decisão metodológica em relação ao protocolo experimental e ao SVM.
+
+### 3.4. Análise dos resultados e documentação
+
+- Complete a fundamentação teórica, a interpretação das métricas, a análise dos hiperparâmetros, a discussão das matrizes de confusão, as conclusões e as referências nos notebooks `04_decision_tree.ipynb` e `05_random_forest.ipynb`.
+
+## 4. Verificação das respostas
+
+As respostas e os códigos gerados pela ferramenta foram verificados por meio dos seguintes procedimentos:
+
+- Execução local completa dos notebooks `04_decision_tree.ipynb` e `05_random_forest.ipynb` sobre a base Yeast preparada (`1.462` instâncias, `8` atributos, `10` classes).
+- Execução das asserções automatizadas de integridade dos dados (`X.shape == (1462, 8)`, ausência de duplicatas e nulos) e de consistência da validação cruzada aninhada (`5` folds externos, `1` instância `ERL` por fold, `240` avaliações internas).
+- Conferência direta dos arquivos CSV exportados em `results/decision_tree/` e `results/random_forest/` (`summary.csv`, `outer_results.csv`, `inner_results.csv`, `confusion_matrix.csv`, `class_report.csv` e `configuration_summary.csv`).
+- Revisão manual das explicações teóricas, fórmulas, pseudocódigo e interpretações numéricas para garantir aderência aos resultados observados.
+
+## 5. Considerações finais
+
+A ferramenta foi utilizada como apoio para acelerar o entendimento teórico, padronizar a implementação conforme os módulos do grupo e estruturar a análise dos resultados. Todo o código foi executado e conferido localmente, e o conteúdo técnico foi revisado pelo integrante responsável.
