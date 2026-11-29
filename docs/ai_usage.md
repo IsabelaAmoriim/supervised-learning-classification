@@ -40,71 +40,51 @@ Durante as conversas, também foram fornecidos códigos, gráficos, tabelas e re
 | Integração | Auxiliar na verificação da consistência dos resultados dos classificadores. |
 | Documentação | Elaborar explicações técnicas para os notebooks e organizar os resultados no GitHub. |
 
-Planejamento e organização
+### 3.1. Planejamento e organização
 
-Analise os requisitos do trabalho e proponha uma divisão de responsabilidades entre os três integrantes do grupo.
+- Analise os requisitos do trabalho e proponha uma divisão de responsabilidades entre os três integrantes do grupo.
+- Sugira uma estrutura de repositório GitHub adequada para organizar os códigos, notebooks, resultados experimentais e documentação do projeto.
 
-Sugira uma estrutura de repositório GitHub adequada para organizar os códigos, notebooks, resultados experimentais e documentação do projeto.
+### 3.2. Análise exploratória e pré-processamento
 
-Análise exploratória e pré-processamento
+- Auxilie na implementação de uma análise exploratória da base Yeast em Python, investigando os tipos de atributos, valores ausentes, duplicatas, estatísticas descritivas e distribuição das classes.
+- Gere códigos para visualizar as distribuições dos atributos, identificar possíveis valores atípicos e investigar as correlações entre as variáveis.
+- Analise os resultados obtidos e discuta quais características da base podem influenciar o desempenho dos classificadores.
+- Considerando os registros duplicados, o desbalanceamento e as diferenças de dispersão entre os atributos, discuta quais técnicas de pré-processamento são adequadas.
+- Auxilie na implementação de um módulo compartilhado para carregamento, preparação e separação dos atributos preditores e rótulos.
 
-Auxilie na implementação de uma análise exploratória da base Yeast em Python, investigando os tipos de atributos, valores ausentes, duplicatas, estatísticas descritivas e distribuição das classes.
+### 3.3. Metodologia experimental
 
-Gere códigos para visualizar as distribuições dos atributos, identificar possíveis valores atípicos e investigar as correlações entre as variáveis.
+- Proponha uma estratégia de avaliação que permita comparar os quatro classificadores utilizando as mesmas partições experimentais e considerando a existência de classes fortemente minoritárias.
+- Explique a adequação das métricas de acurácia, precisão macro, recall macro e F1-macro ao problema investigado.
+- Auxilie na implementação de um módulo de avaliação utilizando validação cruzada estratificada aninhada, com cinco folds externos e quatro internos, selecionando os hiperparâmetros pelo F1-macro.
+- Explique como utilizar pipelines para evitar vazamento de informações durante o pré-processamento e a seleção de hiperparâmetros.
 
-Analise os resultados obtidos e discuta quais características da base podem influenciar o desempenho dos classificadores.
+### 3.4. Implementação da baseline e do SVM
 
-Considerando os registros duplicados, o desbalanceamento e as diferenças de dispersão entre os atributos, discuta quais técnicas de pré-processamento são adequadas.
+- Implemente um classificador de referência utilizando a estratégia de previsão da classe majoritária e explique sua importância para a avaliação dos demais algoritmos.
+- Explique os fundamentos matemáticos do SVM, incluindo hiperplano, margem, vetores de suporte, margem flexível e funções kernel.
+- Elabore um pseudocódigo do SVM multiclasse considerando a estratégia One-vs-One.
+- Proponha e justifique uma grade de hiperparâmetros para o SVM, considerando os kernels linear e RBF, os parâmetros C e gamma, a ponderação das classes e diferentes estratégias de escalonamento.
+- Auxilie na implementação e avaliação do SVM utilizando Scikit-learn e os módulos compartilhados do projeto.
+- Explique o procedimento de treinamento realizado durante a validação cruzada aninhada e o tempo de execução observado.
 
-Auxilie na implementação de um módulo compartilhado para carregamento, preparação e separação dos atributos preditores e rótulos.
+### 3.5. Análise dos resultados
 
-Metodologia experimental
+- Interprete os resultados experimentais do SVM, considerando as métricas agregadas, a variabilidade entre os folds e as configurações selecionadas.
+- Analise a matriz de confusão e identifique as classes que apresentaram maiores dificuldades de classificação.
+- Investigue a influência dos hiperparâmetros sobre o F1-macro utilizando os resultados da validação cruzada interna.
+- Relacione os resultados da classificação com as características identificadas durante a análise exploratória.
 
-Proponha uma estratégia de avaliação que permita comparar os quatro classificadores utilizando as mesmas partições experimentais e considerando a existência de classes fortemente minoritárias.
+### 3.6. Integração, revisão e documentação
 
-Explique a adequação das métricas de acurácia, precisão macro, recall macro e F1-macro ao problema investigado.
+- Auxilie na exportação dos resultados experimentais para arquivos CSV.
+- Identifique e explique a causa dos erros encontrados durante a execução dos notebooks, sugerindo possíveis correções.
+- Revise as implementações do KNN, Decision Tree e Random Forest, verificando sua conformidade com o protocolo experimental compartilhado.
+- Implemente verificações de consistência dos resultados exportados, incluindo o recálculo das métricas a partir das previsões.
+- Auxilie na elaboração das explicações técnicas, interpretações e conclusões dos notebooks.
+- Auxilie na organização da declaração de utilização de inteligência artificial generativa, considerando os requisitos do trabalho.
 
-Auxilie na implementação de um módulo de avaliação utilizando validação cruzada estratificada aninhada, com cinco folds externos e quatro internos, selecionando os hiperparâmetros pelo F1-macro.
-
-Explique como utilizar pipelines para evitar vazamento de informações durante o pré-processamento e a seleção de hiperparâmetros.
-
-Implementação da baseline e do SVM
-
-Implemente um classificador de referência utilizando a estratégia de previsão da classe majoritária e explique sua importância para a avaliação dos demais algoritmos.
-
-Explique os fundamentos matemáticos do SVM, incluindo hiperplano, margem, vetores de suporte, margem flexível e funções kernel.
-
-Elabore um pseudocódigo do SVM multiclasse considerando a estratégia One-vs-One.
-
-Proponha e justifique uma grade de hiperparâmetros para o SVM, considerando os kernels linear e RBF, os parâmetros C e gamma, a ponderação das classes e diferentes estratégias de escalonamento.
-
-Auxilie na implementação e avaliação do SVM utilizando Scikit-learn e os módulos compartilhados do projeto.
-
-Explique o procedimento de treinamento realizado durante a validação cruzada aninhada e o tempo de execução observado.
-
-Análise dos resultados
-
-Interprete os resultados experimentais do SVM, considerando as métricas agregadas, a variabilidade entre os folds e as configurações selecionadas.
-
-Analise a matriz de confusão e identifique as classes que apresentaram maiores dificuldades de classificação.
-
-Investigue a influência dos hiperparâmetros sobre o F1-macro utilizando os resultados da validação cruzada interna.
-
-Relacione os resultados da classificação com as características identificadas durante a análise exploratória.
-
-Integração, revisão e documentação
-
-Auxilie na exportação dos resultados experimentais para arquivos CSV.
-
-Identifique e explique a causa dos erros encontrados durante a execução dos notebooks, sugerindo possíveis correções.
-
-Revise as implementações do KNN, Decision Tree e Random Forest, verificando sua conformidade com o protocolo experimental compartilhado.
-
-Implemente verificações de consistência dos resultados exportados, incluindo o recálculo das métricas a partir das previsões.
-
-Auxilie na elaboração das explicações técnicas, interpretações e conclusões dos notebooks.
-
-Auxilie na organização da declaração de utilização de inteligência artificial generativa, considerando os requisitos do trabalho.
 
 ## 4. Verificação das respostas
 
