@@ -1,0 +1,6 @@
+fold,model__n_neighbors,model__weights,scaler
+1,15,distance,MinMaxScaler()
+2,15,distance,MinMaxScaler()
+3,15,distance,MinMaxScaler()
+4,15,distance,MinMaxScaler()
+5,9,distance,passthrough

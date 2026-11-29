@@ -1,0 +1,19 @@
+configuration,mean,std
+"{'model__n_neighbors': 15, 'model__weights': 'distance', 'scaler': MinMaxScaler()}",0.5618234961849553,0.0283731802214503
+"{'model__n_neighbors': 15, 'model__weights': 'distance', 'scaler': StandardScaler()}",0.553255642729527,0.017994037940794516
+"{'model__n_neighbors': 9, 'model__weights': 'distance', 'scaler': 'passthrough'}",0.5514162926544335,0.011509717192654745
+"{'model__n_neighbors': 9, 'model__weights': 'distance', 'scaler': StandardScaler()}",0.5464595145250395,0.012244470299292601
+"{'model__n_neighbors': 9, 'model__weights': 'distance', 'scaler': MinMaxScaler()}",0.541969723560499,0.009872793110015229
+"{'model__n_neighbors': 9, 'model__weights': 'uniform', 'scaler': 'passthrough'}",0.5417958805566819,0.014121701437621982
+"{'model__n_neighbors': 15, 'model__weights': 'distance', 'scaler': 'passthrough'}",0.5326621598409946,0.02376278197083768
+"{'model__n_neighbors': 3, 'model__weights': 'uniform', 'scaler': MinMaxScaler()}",0.5256678000134016,0.009269274936114059
+"{'model__n_neighbors': 3, 'model__weights': 'uniform', 'scaler': StandardScaler()}",0.522782143244932,0.010488228250578116
+"{'model__n_neighbors': 3, 'model__weights': 'distance', 'scaler': MinMaxScaler()}",0.5213348794831056,0.011318952072476962
+"{'model__n_neighbors': 3, 'model__weights': 'distance', 'scaler': StandardScaler()}",0.5183663944229986,0.010610091064900675
+"{'model__n_neighbors': 3, 'model__weights': 'uniform', 'scaler': 'passthrough'}",0.5175696081993796,0.011609670686544496
+"{'model__n_neighbors': 9, 'model__weights': 'uniform', 'scaler': StandardScaler()}",0.5113166433703495,0.034495944126267726
+"{'model__n_neighbors': 3, 'model__weights': 'distance', 'scaler': 'passthrough'}",0.5112581647287993,0.01308501773545602
+"{'model__n_neighbors': 9, 'model__weights': 'uniform', 'scaler': MinMaxScaler()}",0.5071881705484746,0.0423286713159744
+"{'model__n_neighbors': 15, 'model__weights': 'uniform', 'scaler': StandardScaler()}",0.49147021208248154,0.04064688966311096
+"{'model__n_neighbors': 15, 'model__weights': 'uniform', 'scaler': MinMaxScaler()}",0.4805803068154755,0.03726731907797285
+"{'model__n_neighbors': 15, 'model__weights': 'uniform', 'scaler': 'passthrough'}",0.4585356287578847,0.022801440342285744

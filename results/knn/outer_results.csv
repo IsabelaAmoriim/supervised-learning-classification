@@ -1,0 +1,6 @@
+,fold,best_params,accuracy,precision_macro,recall_macro,f1_macro
+0,1,"{'model__n_neighbors': 15, 'model__weights': 'distance', 'scaler': MinMaxScaler()}",0.6450511945392492,0.621616779704152,0.5694937682257104,0.5777465231669267
+1,2,"{'model__n_neighbors': 15, 'model__weights': 'distance', 'scaler': MinMaxScaler()}",0.5870307167235495,0.657271878072763,0.588095285782001,0.6094428370446574
+2,3,"{'model__n_neighbors': 15, 'model__weights': 'distance', 'scaler': MinMaxScaler()}",0.571917808219178,0.5433076689863288,0.597197932543804,0.5532642844566069
+3,4,"{'model__n_neighbors': 15, 'model__weights': 'distance', 'scaler': MinMaxScaler()}",0.5308219178082192,0.5568278120273977,0.5295910649755307,0.5393167688361376
+4,5,"{'model__n_neighbors': 9, 'model__weights': 'distance', 'scaler': 'passthrough'}",0.6301369863013698,0.6416263825671689,0.6281829088224437,0.630282079032079
